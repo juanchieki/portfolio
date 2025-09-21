@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional small helpers */
+:root {
+  --rosegold: #B76E79;
+  --ivory: #FDF6F0;
+  --gold: #D4AF37;
+  --black: #000000;
+}
